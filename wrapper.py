@@ -9,7 +9,7 @@ class IndorCADWrapper:
         self.app.TerminateOnRelease = False
 
     def _ni(self, name):
-        raise NotImplementedError(f"Нужен VBA-макрос для {name}")
+        raise NotImplementedError(f"Not found tool {name}")
 
     # Группа A
     def create_route_by_tangential_path(self, **kw): self._ni("create_route_by_tangential_path")
